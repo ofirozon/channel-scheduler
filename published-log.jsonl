@@ -583,3 +583,4 @@
 {"channel": "en", "slot_utc": "2026-11-28T12:00:00+00:00", "sent_utc": "2026-11-28T12:04:22.913427+00:00", "late_hours": 0.07, "message_id": 337, "file": "2026-11-28T1200.txt"}
 {"channel": "en", "slot_utc": "2026-11-28T16:00:00+00:00", "sent_utc": "2026-11-28T16:04:12.033943+00:00", "late_hours": 0.07, "message_id": 338, "file": "2026-11-28T1600.txt"}
 {"channel": "he", "slot_utc": "2026-11-28T17:30:00+00:00", "sent_utc": "2026-11-28T17:34:15.146093+00:00", "late_hours": 0.07, "message_id": 511, "file": "2026-11-28T1730.txt"}
+{"channel": "en", "slot_utc": "2026-11-28T20:00:00+00:00", "sent_utc": "2026-11-28T20:04:20.703909+00:00", "late_hours": 0.07, "message_id": 339, "file": "2026-11-28T2000.txt"}
