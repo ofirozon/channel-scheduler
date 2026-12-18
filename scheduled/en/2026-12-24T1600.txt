@@ -1,0 +1,16 @@
+👻 That gray text in your prompt box is a guess at what you'll ask next.
+
+Press `Tab` to take it, then `Enter` to send. Or just type over it.
+
+It isn't quite free. Each suggestion after a reply is a small extra request that counts toward your plan limits or API bill, though it's mostly cached.
+
+If you never use them, turn off Prompt suggestions in `/config`, or set this in your settings file:
+
+`"promptSuggestionEnabled": false`
+
+I'd keep it on for long chores, where the next step is often exactly "now run the tests".
+
+Source: code.claude.com/docs/en/interactive-mode, "Prompt suggestions"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
