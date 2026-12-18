@@ -1,0 +1,20 @@
+🔧 Claude Code can be the toolbox for a different AI app.
+
+It runs as an MCP server, so another client can use its tools to read and edit files. In Claude Desktop, add this to `claude_desktop_config.json`:
+
+```
+{"mcpServers":{"claude-code":{
+  "type":"stdio",
+  "command":"claude",
+  "args":["mcp","serve"]
+}}}
+```
+
+Got `spawn claude ENOENT`? Put the full path from `which claude` in `command`.
+
+Before you connect it, know that asking you to confirm each tool call is now the other app's job. Check that yours does.
+
+Source: code.claude.com/docs/en/mcp, "Use Claude Code as an MCP server"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
