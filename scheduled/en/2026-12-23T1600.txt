@@ -1,0 +1,14 @@
+🌿 A teammate wants you to try their pull request, and you're halfway through your own change.
+
+Leave your files where they are. From your repo, in the shell:
+
+`claude --worktree "#1234"`
+
+Use their PR number. Claude Code fetches it from `origin` into a separate checkout under `.claude/worktrees/pr-1234` and starts the session there.
+
+Keep the quotes, or your shell reads `#` as a comment. It's a fresh checkout, so your `.env` won't be in it. List it in a `.worktreeinclude` file if the app needs it.
+
+Source: code.claude.com/docs/en/worktrees, "Branch from a pull request"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
