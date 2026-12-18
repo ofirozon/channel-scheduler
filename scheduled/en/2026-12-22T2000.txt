@@ -1,0 +1,16 @@
+🚦 Still refreshing a browser tab to see whether anyone reviewed your pull request?
+
+Look at the bottom of Claude Code instead. On a branch with an open PR, the footer shows a link like `PR #446`, and the underline color is the review state: green is approved, yellow is pending, red means changes requested, gray is a draft.
+
+`Cmd+click` on macOS, or `Ctrl+click` elsewhere, opens it.
+
+Nothing there? For github.com, run this once in your shell:
+
+`gh auth login`
+
+GitLab gets an `MR` badge through `glab`, though its colors mean slightly different things.
+
+Source: code.claude.com/docs/en/interactive-mode, "PR review status"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
