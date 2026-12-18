@@ -1,0 +1,14 @@
+🫥 Not every Claude Code session needs to leave a transcript on your disk.
+
+For a throwaway one, maybe you're poking at a customer's data dump, start it like this:
+
+`CLAUDE_CODE_SKIP_PROMPT_HISTORY=1 claude`
+
+Claude Code won't write your prompt history or the session transcript. That also means there's nothing to `--resume` later, so don't use it for work you might come back to.
+
+It only changes what's saved locally. What you type still goes to the model, so it's no excuse to paste a secret.
+
+Source: code.claude.com/docs/en/env-vars (CLAUDE_CODE_SKIP_PROMPT_HISTORY)
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
