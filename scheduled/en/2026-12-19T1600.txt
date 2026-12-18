@@ -1,0 +1,16 @@
+📦 Before you type `/ship`, look at what's lying around in your working tree.
+
+`/ship` opens a pull request, reviews it and keeps pushing fixes for failing checks and review comments. It can also commit every uncommitted change you have, new files included.
+
+So park what doesn't belong. In your shell:
+
+`git stash push -u -- <file>`
+
+Then run `/ship` in Claude Code, and `git stash pop` once it stops watching. On GitHub you need v2.1.333 or later and `gh auth login`.
+
+And check for secrets yourself. It only screens file names like `.env`, not what's inside.
+
+Source: code.claude.com/docs/en/ship-command
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
