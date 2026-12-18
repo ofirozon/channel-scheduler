@@ -1,0 +1,14 @@
+😮‍💨 You hit `Ctrl+C` and there goes the long prompt you were still writing.
+
+It isn't gone. With the prompt box still empty, press:
+
+`Up`
+
+Your draft comes back. Already sent something else in the meantime? Keep pressing `Up` and you'll step back to it. Claude Code holds on to the ten most recent cleared drafts, pasted text and images included.
+
+They only live as long as the session, so get it back before you exit. You'll want v2.1.292 or later for the whole trick.
+
+Source: code.claude.com/docs/en/interactive-mode, "Bring back a cleared draft"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
