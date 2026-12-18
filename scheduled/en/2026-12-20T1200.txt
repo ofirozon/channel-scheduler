@@ -1,0 +1,16 @@
+🥞 Three branches stacked on each other, and you've reviewed only the top one.
+
+Claude Code 2.1.352, out December 17, can take the whole stack in one run:
+
+`/code-review --stack`
+
+It reviews your branch plus the ones it's stacked on, and groups the findings by branch, so you know where each fix belongs.
+
+Add `--comment` and every finding goes to its own branch's pull request. That posts straight to GitHub, so I'd do a first pass without it and read what comes back.
+
+A bug two branches down is much cheaper to fix before you build a fourth on it.
+
+Source: Claude Code changelog (2.1.352)
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
