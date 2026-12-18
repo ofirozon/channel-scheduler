@@ -1,0 +1,14 @@
+🔀 Is your diff panel showing less than you expected?
+
+Check what it's comparing against. With the `/diff` panel open, press:
+
+`Ctrl+X B`
+
+Each press cycles between this session's changes, all your uncommitted changes, and everything since your branch split from the default branch. Look at that last one before you open a pull request. Your choice is remembered per repository.
+
+The panel needs fullscreen rendering, a git repo, a terminal at least 110 columns wide and v2.1.287 or later.
+
+Source: code.claude.com/docs/en/interactive-mode#diff-panel
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
