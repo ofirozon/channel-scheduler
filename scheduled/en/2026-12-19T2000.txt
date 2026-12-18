@@ -1,0 +1,16 @@
+🛠️ The exact JSON for a hook or a permission rule is nobody's favorite thing to remember.
+
+You don't have to. Say what you want in plain words:
+
+`/update-config allow npm test without asking`
+
+Claude edits the matching `settings.json` for you. It handles permissions, environment variables and hooks, so "run prettier after every file edit" is a fair request too.
+
+Read the diff before you move on, especially for anything in `allow`. A rule that's broader than you meant won't announce itself.
+
+For theme or model, use `/config` instead.
+
+Source: code.claude.com/docs/en/commands (/update-config)
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
