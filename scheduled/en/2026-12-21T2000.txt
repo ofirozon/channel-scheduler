@@ -1,0 +1,16 @@
+📊 Your status bar can know when a Claude session is stuck waiting for you.
+
+From your shell:
+
+`claude agents --json`
+
+You get your live sessions as a JSON array. Look for `status` set to `waiting`, and `waitingFor` tells you why, such as a permission prompt or a question for you.
+
+Add `--all` to include finished background sessions too.
+
+I'd feed it into a tmux status line or a small notifier script. It beats clicking through terminals to find the one that's been sitting on "allow this command?" since lunch.
+
+Source: code.claude.com/docs/en/agent-view
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
