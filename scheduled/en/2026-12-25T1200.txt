@@ -1,0 +1,14 @@
+🧹 The code works, and it's still a bit of a mess.
+
+That's when I'd type this in Claude Code, before opening the pull request:
+
+`/simplify`
+
+Four review agents look at your changes in parallel: is there a helper you could've reused, can it be simpler, is it wasteful, does it sit at the right level. Then the fixes get applied, so read the diff afterwards.
+
+It isn't a bug hunt. It won't tell you the logic is wrong. Run `/code-review` for that.
+
+Source: code.claude.com/docs/en/commands (/simplify)
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
