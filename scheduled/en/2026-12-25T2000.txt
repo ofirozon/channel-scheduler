@@ -1,0 +1,18 @@
+🕵️ Something edited your Claude settings mid-session, and you'd like to know when.
+
+A `ConfigChange` hook can keep a diary. Add this to `~/.claude/settings.json` (it needs `jq`):
+
+```
+{"hooks":{"ConfigChange":[{"hooks":[
+ {"type":"command","command":"jq -c '{source,file_path}' >> ~/claude-config.log"}
+]}]}}
+```
+
+Each change to a settings or skill file in a running session adds a line.
+
+One gap: a rule you approve with "don't ask again" won't show up from the session where you clicked it.
+
+Source: code.claude.com/docs/en/hooks, "ConfigChange"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
