@@ -1,0 +1,14 @@
+🔌 Some jobs need one MCP server, and your setup loads every one you've ever added.
+
+Put the one you want in its own file, say `mcp.json`, then start from your shell:
+
+`claude --strict-mcp-config --mcp-config ./mcp.json`
+
+Claude Code loads what's in that file and skips the servers from `.mcp.json`, `~/.claude.json` and plugins. Nothing gets uninstalled.
+
+I like it for scripts, where a surprise tool is the last thing you want. On a work machine with a `managed-mcp.json`, it'll refuse to start.
+
+Source: code.claude.com/docs/en/cli-reference and /managed-mcp
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
