@@ -1,0 +1,18 @@
+⏳ A forgotten `/loop` can now keep running for a month.
+
+Recurring tasks used to expire after 7 days. Since Claude Code 2.1.330 it's 30 days. So if you saw "seven days" somewhere, including here, that's out of date.
+
+Which makes cleanup your job. In any session with a loop going, ask:
+
+`what scheduled tasks do I have?`
+
+Then cancel the ones you're done with, by name:
+
+`cancel the deploy check loop`
+
+Don't count on `Esc` for a loop you gave an interval. It won't stop it.
+
+Source: code.claude.com/docs/en/scheduled-tasks
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
