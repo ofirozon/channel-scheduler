@@ -1,0 +1,12 @@
+🐣 There's a pet hiding in Claude Code until January 3.
+
+Type `/buddy`, press `Enter` to open the picker, then `Enter` again to hatch it. It sits beside your message box and sometimes comments on what you're working on. What it says doesn't count toward your usage limits.
+
+You need a Pro, Max or Ultra plan. In the terminal that also means v2.1.347 or later and `/tui fullscreen`.
+
+Know this before you hatch: to decide what to say, it sends Anthropic short excerpts of your session. Pick "no buddy" to turn it off.
+
+Source: code.claude.com/docs/en/buddy
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
