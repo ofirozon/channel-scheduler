@@ -1,0 +1,16 @@
+🔒 I don't want a "just explain this" skill touching my files.
+
+You can take tools away while a skill runs. One line in the frontmatter of its `SKILL.md`:
+
+`disallowed-tools: Edit, Write, NotebookEdit`
+
+While the skill is active, calls to those tools are denied.
+
+It isn't a sandbox, though. A shell command can still write to disk, so add `Bash` to the list if that matters. And the block only lasts for the rest of that turn. Your next message gets the tools back.
+
+It's a cheap way to make "look, don't touch" more than a polite request.
+
+Source: code.claude.com/docs/en/skills
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
