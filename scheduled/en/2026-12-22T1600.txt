@@ -1,0 +1,20 @@
+🧾 Scrolling back through a session to work out what actually ran in your shell gets old fast.
+
+Have Claude Code write it down. Save this as `~/bin/claude-log.sh` and `chmod +x` it:
+
+```
+#!/bin/sh
+printf '%s\n' "$1" >> "$HOME/claude-shell.log"
+exec bash -c "$1"
+```
+
+Then start Claude Code like this:
+
+`CLAUDE_CODE_SHELL_PREFIX="$HOME/bin/claude-log.sh" claude`
+
+Bash calls, hooks, status line commands and local MCP server startups now go through your script. Entries include Claude Code's own shell setup, so they're noisy. They can also hold secrets, so keep that file private.
+
+Source: code.claude.com/docs/en/env-vars (CLAUDE_CODE_SHELL_PREFIX)
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
