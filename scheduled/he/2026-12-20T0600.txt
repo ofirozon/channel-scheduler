@@ -1,0 +1,33 @@
+🧩 מקלידים ל-AI את אותה בקשה שוב ושוב? שמרו אותה פעם אחת.
+
+מדריך קצר: סקיל ראשון ב-Claude Code, שמסכם שינויים שעוד לא נשמרו ב-git.
+
+1. יוצרים תיקייה:
+mkdir -p ~/.claude/skills/summarize-changes
+
+2. שומרים בתוכה קובץ SKILL.md עם התוכן הזה:
+
+---
+description: Summarizes uncommitted changes and flags anything risky. Use when the user asks what changed.
+---
+
+## Current changes
+
+!`git diff HEAD`
+
+## Instructions
+
+Summarize the changes above in two or three bullet points, then list any risks. If the diff is empty, say there are no uncommitted changes.
+
+3. נכנסים לפרויקט git, משנים משהו קטן בקובץ, ומריצים claude.
+
+4. כותבים /summarize-changes, או פשוט שואלים: What did I change?
+
+מה קורה כאן: השורה שמתחילה בסימן קריאה מריצה את הפקודה, והפלט שלה נכנס להוראות לפני שקלוד קורא אותן. השדה description עוזר לקלוד להחליט מתי להפעיל את הסקיל לבד.
+
+למה זה שווה את הזמן שלכם: בקשה שחוזרת הופכת לפקודה אחת, בכל הפרויקטים במחשב.
+
+מקור: code.claude.com/docs/en/skills
+
+🤖 בינה בקטנה, כלי AI פרקטי אחד ביום, בעברית
+👉 t.me/AIhebrew · instagram.com/ai_il_core
