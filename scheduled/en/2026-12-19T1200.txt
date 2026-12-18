@@ -1,0 +1,14 @@
+🚧 You can now make Claude ask before one kind of MCP call, not all of them.
+
+Claude Code 2.1.352, released December 17, reads rules on a tool's parameter from settings files. In `.claude/settings.json`:
+
+`"permissions": {"ask": ["mcp__github__create_pull_request(repo:acme*)"]}`
+
+That one prompts when the `repo` value starts with `acme`. It works in `deny` too, not in `allow`.
+
+Update first. Older versions skip the whole rule, so you'd think you're covered when you aren't. `claude doctor` lists anything it skipped.
+
+Source: Claude Code changelog (2.1.352), code.claude.com/docs/en/permissions
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
