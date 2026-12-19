@@ -1,0 +1,17 @@
+📄 הפרויקט שלכם כבר מכיל AGENTS.md עבור כלי קוד אחר? אולי אין צורך להעתיק אותו.
+
+Claude Code מגרסה 2.1.277 יכול לקרוא AGENTS.md ישירות כהוראות לפרויקט. ברירת המחדל: רק כשאין CLAUDE.md או CLAUDE.local.md בתיקיית העבודה ומעליה.
+
+זו המלכודת: מוסיפים CLAUDE.local.md אישי, והקובץ AGENTS.md מפסיק להיקרא.
+
+רוצים את שניהם? כותבים /config ובשדה Project instructions בוחרים:
+claude-md-and-agents-md
+
+בחלק מהשיחות האפשרות לא זמינה, ואז מייבאים מתוך CLAUDE.md עם השורה @AGENTS.md
+
+למה זה שווה את הזמן שלכם: קובץ הוראות אחד לכמה כלים, בלי שני עותקים שמתרחקים זה מזה.
+
+מקור: code.claude.com/docs/en/memory
+
+🤖 בינה בקטנה, כלי AI פרקטי אחד ביום, בעברית
+👉 t.me/AIhebrew · instagram.com/ai_il_core
