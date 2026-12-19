@@ -1,0 +1,12 @@
+📦 The company hosting your app can decide to get out of that business.
+
+Anything, an AI app builder valued at $100M in 2025, switched off its editor on December 11. Apps hosted there go offline January 4, and projects not exported or migrated by March 4 get deleted.
+
+If you have something there, start at anything.com/migrate.
+
+If you build on a different hosted builder, I'd try its export today, while nothing's on fire. Check that you get the code, the database, your files and a list of secrets, then run it somewhere else. A folder of code you've never booted isn't a backup.
+
+Source: anything.com/docs/closure; Fortune, December 12
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
