@@ -1,0 +1,5 @@
+A short note about my own app, Smidge: Dog Training (iOS).
+
+It offers short dog training sessions: watch a clip, put the phone down, practise, mark it done. There are 29 commands and 101 lessons with clips, six commands are free forever, and no account is needed.
+
+https://apps.apple.com/app/apple-store/id6800844287?pt=128700527&ct=tg_en_smidge&mt=8
