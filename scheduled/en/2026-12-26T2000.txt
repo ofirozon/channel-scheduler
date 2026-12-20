@@ -1,0 +1,16 @@
+🗓️ If you run Claude Code on Amazon Bedrock, put January 8, 2027 in your calendar.
+
+That's when Claude Opus 4.1 retires there. A model ID pinned months ago is easy to forget, so look for it from your project folder:
+
+`env | grep opus-4-1; grep -rs opus-4-1 .claude ~/.claude/settings.json`
+
+If something turns up, move the pin to a newer model. In US regions that could be:
+
+`us.anthropic.claude-opus-4-8`
+
+Check your CI variables too, since that command can't see them. Much nicer to find this now than in a failed job.
+
+Source: Claude Code changelog (2.1.353); code.claude.com/docs/en/amazon-bedrock
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
