@@ -1,0 +1,29 @@
+🧐 שכחתם שורת דיבוג בקוד, וגיליתם רק אחרי ה-commit?
+
+מדריך מיני: Claude Code עובר על השינויים לפני כל commit.
+
+1. ודאו שאין כבר קובץ בשם .git/hooks/pre-commit בפרויקט, כדי לא לדרוס אותו.
+
+2. צרו את הקובץ עם התוכן הבא:
+
+#!/bin/sh
+git diff --cached | claude -p "Review this diff. List leftover debug prints and obvious bugs, one short line each with the file name. If there are none, reply OK." --tools ""
+exit 0
+
+3. הפכו אותו להרצה:
+chmod +x .git/hooks/pre-commit
+
+4. עבדו כרגיל: git add ואז git commit. ההערות יופיעו בטרמינל.
+
+טוב לדעת:
+• ההוק רק מעיר. ה-commit עובר גם כשיש ממצאים.
+• --tools "" מכבה את הכלים המובנים, וצריך לבוא אחרי הבקשה.
+• השינויים נשלחים למודל ונספרים בשימוש שלכם.
+• לדילוג חד פעמי: git commit --no-verify
+
+למה זה שווה את הזמן שלכם: זוג עיניים נוסף על כל commit, בהתקנה של כמה דקות.
+
+מקור: code.claude.com/docs/en/headless
+
+🤖 בינה בקטנה, כלי AI פרקטי אחד ביום, בעברית
+👉 t.me/AIhebrew · instagram.com/ai_il_core
