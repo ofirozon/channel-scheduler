@@ -1,0 +1,19 @@
+💸 Not every subagent needs your most expensive model.
+
+If yours mostly search and summarize, I'd try them all on Haiku. Put this in your settings file:
+
+```
+{"env":{
+  "CLAUDE_CODE_SUBAGENT_MODEL": "haiku",
+  "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1"
+}}
+```
+
+You need both lines (v2.1.257 or later), or Explore and Plan won't switch. Forks still run on your main model.
+
+It also overrides the model you set on your own agents, so skip it if your reviewer needs the big one. `/tasks` shows what each running subagent is using.
+
+Source: code.claude.com/docs/en/sub-agents, "Run every subagent on one model"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
