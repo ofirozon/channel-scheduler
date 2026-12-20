@@ -1,0 +1,14 @@
+🕳️ A bug got past review, and you fixed it. Would the next one like it get through too?
+
+You can test that instead of guessing. At your repo root, in Claude Code:
+
+`/eval-builder`
+
+It finds old pull requests that introduced bugs, runs `/code-review` on them and shows which ones it catches. Then you add a `REVIEW.md` rule for a miss and run it again.
+
+It's in beta, needs a Claude subscription (not an API key) and v2.1.346 or later, and the runs count toward your usage. I'd start with the bug that cost you the most.
+
+Source: code.claude.com/docs/en/eval-builder
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
