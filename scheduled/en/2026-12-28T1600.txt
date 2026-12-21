@@ -1,0 +1,10 @@
+🔀 Switching models doesn't have to wipe the prompt you're halfway through typing.
+
+Press `Alt+P`, or `Option+P` on a Mac, and pick another model from the menu. Your draft stays right where it was.
+
+So when you notice mid-sentence that this one needs the bigger model, you change it and keep typing. On macOS the Option shortcuts only work once your terminal treats Option as Meta, which is a setting in the terminal, not in Claude Code.
+
+Source: code.claude.com/docs/en/interactive-mode, keyboard shortcuts
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
