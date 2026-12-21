@@ -1,0 +1,12 @@
+🧩 A `claude -p` script that starts background work can end up with only half of Claude's answer.
+
+If Claude answers, kicks off a background task, and answers again, `result` holds just the last turn. From v2.1.353, JSON output also carries an `earlier_results` array, oldest first. Print all of it:
+
+`claude -p "Run the tests in the background and report" --allowedTools "Bash" --output-format json | jq -r '.earlier_results[]?, .result'`
+
+The `?` matters, because the array only exists when there was an earlier answer. Otherwise a script reads a short follow-up as the whole reply.
+
+Source: code.claude.com/docs/en/headless, "Read answers when background work starts another turn"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
