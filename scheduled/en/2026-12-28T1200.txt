@@ -1,0 +1,14 @@
+🐢 Claude kicked off a slow build, and now you're both staring at it.
+
+Press this while it runs:
+
+`Ctrl+B`
+
+The command moves to the background and Claude can take your next prompt while it keeps going. Output lands in a file Claude can read later, and `/tasks` lists what's running. In tmux, press it twice.
+
+Background tasks stop when you quit Claude Code, so don't count on one outliving your session.
+
+Source: code.claude.com/docs/en/interactive-mode, "Background Bash commands"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
