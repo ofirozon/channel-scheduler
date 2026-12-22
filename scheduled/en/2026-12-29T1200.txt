@@ -1,0 +1,14 @@
+🧹 Somewhere in your CLAUDE.md, one rule probably contradicts another by now.
+
+Let Claude find it. In a session, run:
+
+`/doctor prompt-audit`
+
+It reads your CLAUDE.md files, rules, skills, subagents and output styles, then reports instructions written for older models, references to files or commands that no longer exist, and files that disagree with each other. You get proposed edits, and nothing changes until you ask it to apply them.
+
+Give it a path to check just one thing, like `/doctor prompt-audit .claude/skills/deploy`. It needs v2.1.283 or later.
+
+Source: code.claude.com/docs/en/memory, "Audit your instruction files"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
