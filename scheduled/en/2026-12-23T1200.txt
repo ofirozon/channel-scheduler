@@ -1,14 +1,14 @@
-🔌 Some jobs need one MCP server, and your setup loads every one you've ever added.
+🔧 Opus 5.6 is the new default, and your effort setting didn't follow.
 
-Put the one you want in its own file, say `mcp.json`, then start from your shell:
+Claude Code v2.1.354 (December 21) moved Opus and Sonnet to 5.6. Effort now starts at medium, even if you had 5.5 on high. Set it again:
 
-`claude --strict-mcp-config --mcp-config ./mcp.json`
+`/effort`
 
-Claude Code loads what's in that file and skips the servers from `.mcp.json`, `~/.claude.json` and plugins. Nothing gets uninstalled.
+A custom auto-compact window gets dropped the same way, so `/autocompact` puts that back.
 
-I like it for scripts, where a surprise tool is the last thing you want. On a work machine with a `managed-mcp.json`, it'll refuse to start.
+If you'd rather stay on 5.5 for now, `/model claude-opus-5-5` does it. Worth a glance before a long session, since the default changed under you.
 
-Source: code.claude.com/docs/en/cli-reference and /managed-mcp
+Source: Claude Code changelog, v2.1.354
 
 🤖 Claude Code Daily, one practical tip a day
 👉 t.me/DailyClaudeTips
