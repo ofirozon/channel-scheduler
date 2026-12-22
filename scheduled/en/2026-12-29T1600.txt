@@ -1,0 +1,10 @@
+📁 Sorting subagents into folders works fine, Claude Code doesn't mind.
+
+Drop files into `.claude/agents/review/` or `.claude/agents/research/`. Both `.claude/agents/` and `~/.claude/agents/` get scanned recursively, and the folder never becomes part of the agent's identity. Only the `name` in the frontmatter does.
+
+So two files declaring the same `name` in one agents directory means only one of them loads, and you won't see an error for it. Keep names unique, and if something seems to be missing, `/doctor` reports the clash and offers to rename.
+
+Source: code.claude.com/docs/en/sub-agents
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
