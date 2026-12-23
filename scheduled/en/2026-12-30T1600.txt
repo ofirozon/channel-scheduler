@@ -1,0 +1,12 @@
+🎯 A `/goal` with no limit keeps starting turns until the condition holds, which is a lot of rope.
+
+`/goal` makes Claude keep working across turns until a condition is met. Put the exit in the condition itself:
+
+`/goal all tests in test/auth pass and npm run lint exits 0, or stop after 20 turns`
+
+Now a goal that can't be reached should end at 20 instead of burning tokens all afternoon. Run `/goal` with no arguments any time to see turns evaluated and tokens spent so far.
+
+Source: code.claude.com/docs/en/goal, "Write an effective condition"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
