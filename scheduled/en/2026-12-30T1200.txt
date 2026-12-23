@@ -1,0 +1,12 @@
+⌨️ You don't need the `/effort` slider to change effort mid-session.
+
+`Shift+Up` moves one level higher, `Shift+Down` one lower. If your terminal swallows those keys, `Ctrl+X` then `=` or `-` does the same, and you have to let go of Ctrl before the second key. The `Ctrl+X` pair needs v2.1.323 or later.
+
+It only lasts for the current session, so your settings stay untouched. If Claude Code asks "Change effort level?" and you confirm, the next reply can be slower and pricier because the prompt cache misses.
+
+Lower for a rename, higher for the bug that's eaten your morning.
+
+Source: code.claude.com/docs/en/model-config, "Change the effort level with keyboard shortcuts"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
