@@ -1,0 +1,16 @@
+🔒 I keep a folder of notes that no sandboxed command has any business reading, but I don't want it locked forever either.
+
+`sandbox.filesystem.ask` is the middle option. In `~/.claude/settings.json`:
+
+```
+{"sandbox":{"filesystem":{"ask":["~/Notes"]}}}
+```
+
+Sandboxed commands can't open `~/Notes` until you say yes. When one trips on it, you get a prompt after Claude finishes responding, and the approval lasts for that session. It needs v2.1.354 or later, and `claude -p` runs get blocked with no prompt.
+
+You decide per session, instead of choosing between deny and allow forever.
+
+Source: code.claude.com/docs/en/settings-reference, `sandbox.filesystem.ask`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
