@@ -1,0 +1,16 @@
+🙌 Vim mode in the prompt box is nicer when Esc isn't a stretch away.
+
+If you edit prompts the vim way, map `jj` to Escape. In `~/.claude/settings.json`:
+
+```
+{"editorMode":"vim","vimInsertModeRemaps":{"jj":"<Esc>"}}
+```
+
+Type `jj` in INSERT mode and you land in NORMAL mode, with neither j left in your text. To write a word that contains `jj`, pause between the two keys for a second. It only works from your user settings, so a repo's `.claude/settings.json` can't remap your keys.
+
+Your hands stay on the home row.
+
+Source: code.claude.com/docs/en/interactive-mode, "Remap INSERT-mode key sequences"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
