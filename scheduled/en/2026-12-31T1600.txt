@@ -1,0 +1,14 @@
+⏸️ You need your shell for ten seconds, and you'd rather not lose this session.
+
+Press `Ctrl+Z` inside Claude Code. It suspends the process and drops you back at your shell. Check a log, run `git status`, whatever you needed. Then type:
+
+`fg`
+
+You're back in the same session, right where you left it. Claude is paused the whole time you're out, so don't expect anything to run until you `fg`.
+
+It's Unix only, so macOS and Linux but not Windows. For a one-line check it beats opening another terminal tab.
+
+Source: code.claude.com/docs/en/interactive-mode, keyboard shortcuts
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
