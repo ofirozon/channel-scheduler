@@ -1,0 +1,14 @@
+🔎 A full debug log is a haystack when you only care about MCP.
+
+Start Claude Code with a filter instead:
+
+`claude --debug='mcp,startup'`
+
+Only those categories get logged. `--debug='!mcp'` does the opposite and leaves MCP out. Keep the `=` and the quotes: with a space, debug mode switches on and nothing is filtered, and you won't get an error to tell you.
+
+The log goes to `~/.claude/debug/<session-id>.txt`, or wherever `--debug-file` points.
+
+Source: code.claude.com/docs/en/cli-reference, `--debug`, and /debug-your-config
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
