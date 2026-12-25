@@ -1,0 +1,14 @@
+🪢 Resume one session in two terminals and the history quietly gets tangled.
+
+Both terminals write to the same transcript, so when you resume it later, messages from one of them can be missing. Recent versions print a notice when a conversation is still open somewhere else, but it only warns you, it doesn't stop anything.
+
+If you really want both going, fork each one:
+
+`claude --resume --fork-session`
+
+Every terminal gets its own copy of the history and nothing gets overwritten. Cheap insurance for the tab you forgot you left open.
+
+Source: code.claude.com/docs/en/sessions, Claude Code changelog 2.1.354
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
