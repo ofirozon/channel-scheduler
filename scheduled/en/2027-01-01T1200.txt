@@ -1,0 +1,14 @@
+⏳ On a subscription plan, Claude Code can wait out a usage limit and then carry on by itself.
+
+It does that by default (v2.1.234 or later). If you'd rather decide yourself when a task picks back up, put this in your user settings:
+
+`{"autoContinueAtUsageLimit": false}`
+
+Or untick "Continue automatically at usage limit" in `/config`. A countdown already running? Esc on an empty prompt cancels it. You can still start a wait yourself from `/rate-limit-options`.
+
+Worth a look before you leave a long task running and walk away.
+
+Source: code.claude.com/docs/en/interactive-mode, "Turn automatic continue off"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
