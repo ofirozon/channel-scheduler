@@ -1,0 +1,14 @@
+📊 A chart that a colorblind teammate can't read isn't finished.
+
+Claude Code ships a bundled skill for this:
+
+`/dataviz plot weekly signups from data.csv`
+
+Claude picks the chart form that suits the data, assigns colors by role, and runs a script that checks the palette for colorblind safety and contrast. The palette is a neutral placeholder meant to be replaced with your own, so say so if you have brand colors.
+
+I'd use it for any chart that leaves your laptop.
+
+Source: code.claude.com/docs/en/commands, `/dataviz`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
