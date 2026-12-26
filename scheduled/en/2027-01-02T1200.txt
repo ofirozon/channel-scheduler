@@ -1,0 +1,14 @@
+🚦 You can allow a whole family of commands and still get stopped on one of them.
+
+Say you've approved every `npm run` script but want a pause before the deploy. In your settings file:
+
+```
+{"permissions":{"allow":["Bash(npm run *)"],"ask":["Bash(npm run deploy *)"]}}
+```
+
+Claude Code checks deny rules first, then ask, then allow, and the first match wins. So `npm run deploy` still waits for your yes, and `npm run test` goes straight through. A more specific allow rule can't override an ask rule.
+
+Source: code.claude.com/docs/en/permissions, "Manage permissions"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
