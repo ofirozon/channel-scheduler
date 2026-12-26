@@ -1,0 +1,14 @@
+🧩 Hand-writing subagent frontmatter is the slow way to make one.
+
+Just tell Claude what you want:
+
+`create a subagent that reviews diffs for missing tests, read-only, project scope`
+
+It writes a markdown file to `.claude/agents/` for one repo, or `~/.claude/agents/` if you want it everywhere. Open the result and check the `tools:` line. A reviewer needs `Read, Grep, Glob` and nothing that writes.
+
+Typing `/agents` on current versions only reminds you of this, so don't wait for a wizard.
+
+Source: code.claude.com/docs/en/sub-agents
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
