@@ -1,0 +1,12 @@
+The spinner and shimmer in Claude Code are fun for about a day.
+
+If the motion distracts you, or you use a screen magnifier and it gets in the way, turn it off. Open `/config` and switch on "Reduce motion", or put this in any settings file:
+
+`{"prefersReducedMotion": true}`
+
+That reduces or turns off the spinner, the shimmer and the flash effects. Output and behavior stay the same. Only the animation goes quiet.
+
+Source: code.claude.com/docs/en/settings-reference, `prefersReducedMotion`, and /accessibility
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
