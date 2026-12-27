@@ -1,0 +1,1 @@
+Tip: before a long Claude session, write the goal and the done-condition in two lines at the top. When the thread gets long, paste those two lines back in. It keeps the work on track without starting over.
