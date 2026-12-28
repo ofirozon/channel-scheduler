@@ -1,0 +1,14 @@
+☁️ A cloud session you started from your phone can finish on your laptop.
+
+Inside any Claude Code session, run:
+
+`/teleport`
+
+That opens a picker of your cloud sessions (`/tp` is the short form), and picking one loads the conversation into your terminal. Run it from a checkout of the same repo, not a fork, and commit or stash first. The session's branch has to be pushed too.
+
+One thing to know: after teleporting, new work stays local and doesn't show up in the cloud session.
+
+Source: code.claude.com/docs/en/claude-code-on-the-web, "From cloud to terminal"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
