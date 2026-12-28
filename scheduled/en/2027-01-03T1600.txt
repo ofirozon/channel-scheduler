@@ -8,7 +8,7 @@ Or from any shell:
 
 `claude stop <id>`
 
-The transcript and any worktree are kept either way, so you can still `claude --resume` it later. A forgotten background session quietly keeps spending your usage.
+The transcript and any worktree are kept either way, so you can still `claude --resume` it later. Check `claude agents` now and then for sessions you meant to end.
 
 Source: code.claude.com/docs/en/agent-view, code.claude.com/docs/en/commands
 
