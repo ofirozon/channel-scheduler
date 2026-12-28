@@ -1,0 +1,10 @@
+Ever wonder what changed in your last update? You don't have to leave the terminal.
+
+Run `/changelog` and you can browse the release notes by version and search them. `/release-notes` is the old name and still works. It needs v2.1.345 or later.
+
+I reach for it when something behaves differently after an upgrade and I can't tell if it's me or the release. Searching for the feature name beats scrolling GitHub.
+
+Source: code.claude.com/docs/en/commands, `/changelog`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
