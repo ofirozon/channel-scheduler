@@ -1,0 +1,12 @@
+🎨 You can recolor Claude Code without building a whole theme.
+
+Drop a file at `~/.claude/themes/mine.json`:
+
+`{"name":"Mine","base":"dark","overrides":{"error":"#ff5555","success":"#50fa7b"}}`
+
+Then pick "Mine" in `/theme`. Anything you don't override falls through to the `base` preset, so two colors is a complete theme. Prefer clicking to JSON? "New custom theme…" at the bottom of the `/theme` list walks you through it.
+
+Source: code.claude.com/docs/en/terminal-config, "Create a custom theme"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
