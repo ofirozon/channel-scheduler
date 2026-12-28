@@ -1,0 +1,16 @@
+Backgrounding a session and stopping it are two different things, and the keys for the first won't do the second.
+
+Pressing ← on an empty prompt, `/exit`, `Ctrl+Z` and a double `Ctrl+C` all detach and leave the session running. To end one for real, type this inside it:
+
+`/stop`
+
+Or from any shell:
+
+`claude stop <id>`
+
+The transcript and any worktree are kept either way, so you can still `claude --resume` it later. A forgotten background session quietly keeps spending your usage.
+
+Source: code.claude.com/docs/en/agent-view, code.claude.com/docs/en/commands
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
