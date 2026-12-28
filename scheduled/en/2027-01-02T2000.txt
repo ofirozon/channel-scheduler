@@ -1,0 +1,14 @@
+🖱️ If scrolling in fullscreen mode feels like wading through mud, blame your terminal first.
+
+Some terminals, the VS Code one included, send exactly one scroll event per wheel notch, and Claude Code can't tell. Run:
+
+`/scroll-speed`
+
+Scroll while the dialog is open, nudge the number with ← and → until it feels right, then press Enter to save. If you'd rather use a variable, `export CLAUDE_CODE_SCROLL_SPEED=3` does the same job, and 3 matches vim.
+
+JetBrains terminals ignore it, so don't bother there.
+
+Source: code.claude.com/docs/en/fullscreen, "Mouse wheel scrolling"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
