@@ -1,0 +1,10 @@
+📈 `/stats` is a shortcut, and a handy one.
+
+It's an alias for `/usage`, but it opens straight on the Stats tab, where your activity stats live. Type `/stats` instead of `/usage` and skip the tab switch. `/cost` is another alias for the same command.
+
+On a paid plan, `/usage` also breaks down what counts against your plan limits. That's the one to open when your limit runs out earlier than you expected.
+
+Source: code.claude.com/docs/en/commands, `/usage`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
