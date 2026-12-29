@@ -1,0 +1,14 @@
+🔌 Claude Code connects to your IDE on its own when you launch it from the IDE's built-in terminal. Inside tmux, that can quietly fail.
+
+tmux hides the parent terminal, so auto-detection misses the IDE. Force it:
+
+`CLAUDE_CODE_AUTO_CONNECT_IDE=true claude`
+
+Going the other way, `false` stops the automatic connection if you don't want Claude touching your editor. The variable beats the `autoConnectIde` setting when both exist.
+
+Run `/ide` afterwards to check it's connected.
+
+Source: code.claude.com/docs/en/env-vars, `CLAUDE_CODE_AUTO_CONNECT_IDE`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
