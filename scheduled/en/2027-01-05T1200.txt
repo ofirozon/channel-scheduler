@@ -1,0 +1,12 @@
+Claude runs `cd build` once, and every command after that runs from build/. Sometimes that's exactly what you don't want.
+
+In the main session, a `cd` carries over to later Bash commands, as long as the command exits 0 and ends inside your project or an added directory. If you'd rather every command start from the project root, set:
+
+`CLAUDE_BASH_MAINTAIN_PROJECT_WORKING_DIR=1`
+
+Then a stray `cd` can't send the next `rm` or `git` command somewhere you didn't expect. I'd turn it on for any repo with a `build/` or `dist/` folder.
+
+Source: code.claude.com/docs/en/tools-reference, "Bash tool behavior"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
