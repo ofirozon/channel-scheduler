@@ -1,0 +1,16 @@
+🔔 A warning flashed under your prompt and was gone before you could read it.
+
+Run:
+
+`/notifications`
+
+It lists what Claude Code has told you this session: an expiring login, an MCP server that needs you to sign in again, that kind of thing. You get the whole message instead of the one-line version.
+
+It needs v2.1.348 or later and it's rolling out gradually, so if it's not in your `/` menu yet, run `/status` and look under "System diagnostics".
+
+Worth knowing before you spend twenty minutes wondering why an MCP tool vanished.
+
+Source: code.claude.com/docs/en/commands, /errors
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
