@@ -1,0 +1,12 @@
+📋 `[Pasted text #1 +120 lines]` still contains everything you pasted.
+
+Claude Code collapses anything over 800 characters or three lines so the prompt box stays usable, and sends the full text when you hit Enter. For something truly big, a whole file or a long log, skip the paste. Save it and ask:
+
+`Read build.log and tell me why step three failed`
+
+Claude can point back to the file by path in later turns, and your transcript stays readable. In VS Code's terminal I'd always do it this way, since it can drop characters from very large pastes.
+
+Source: code.claude.com/docs/en/terminal-config, "Paste large content"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
