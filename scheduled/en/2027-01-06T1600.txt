@@ -1,0 +1,14 @@
+⌨️ On Windows, one tap of Backspace shouldn't delete a whole word.
+
+If it does, your terminal is sending `^H` for plain Backspace, and Claude Code reads that as Ctrl+Backspace there. Tell it otherwise:
+
+`CLAUDE_CODE_BS_AS_CTRL_BACKSPACE=0`
+
+Set it in your environment and start Claude Code again. Backspace and Ctrl+H then erase one character each. If you have the opposite problem on macOS or Linux, where Ctrl+Backspace only erases one character, set it to `1`.
+
+Small fix, but you feel it every few seconds.
+
+Source: code.claude.com/docs/en/terminal-config, "Fix Backspace deleting a whole word on Windows"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
