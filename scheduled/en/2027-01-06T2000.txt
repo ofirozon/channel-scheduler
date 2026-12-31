@@ -1,0 +1,12 @@
+🪟 Your terminal tab keeps renaming itself while Claude works.
+
+That's the session title. Claude Code rewrites it from the conversation, using a small background model request. If you'd rather name your tabs yourself, launch with:
+
+`CLAUDE_CODE_DISABLE_TERMINAL_TITLE=1 claude`
+
+Claude Code stops touching the title and skips that request. It also turns off the status reports some terminals show per session, so if you lean on those across several sessions, leave it alone.
+
+Source: code.claude.com/docs/en/env-vars, `CLAUDE_CODE_DISABLE_TERMINAL_TITLE`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
