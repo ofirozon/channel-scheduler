@@ -1,0 +1,12 @@
+Requests keep timing out on a slow network or behind a proxy?
+
+Each API request attempt gets 10 minutes to start answering, and you can stretch that:
+
+`API_TIMEOUT_MS=1200000 claude`
+
+It only covers the wait for the first response, not how long a streaming reply runs after that. Set it to `0` to remove the limit (v2.1.305 or later), though a non-streaming attempt in a local session still gives up after 300 seconds.
+
+Source: code.claude.com/docs/en/env-vars, `API_TIMEOUT_MS`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
