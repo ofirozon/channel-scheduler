@@ -1,0 +1,10 @@
+🙋 The "How is Claude doing?" survey is easy to tune out, and just as easy to turn off.
+
+`CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY=1 claude`
+
+If you'd rather see it less often than never, the `feedbackSurveyRate` setting samples it instead. And if you've already set `DISABLE_TELEMETRY` or `DO_NOT_TRACK`, the surveys are off anyway, so there's nothing to do.
+
+Source: code.claude.com/docs/en/env-vars, `CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
