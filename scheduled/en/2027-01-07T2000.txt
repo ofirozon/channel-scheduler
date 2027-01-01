@@ -1,0 +1,10 @@
+🔒 When you type `@src/` in a prompt, Claude Code expands the mention for you. You can make it stop.
+
+`CLAUDE_CODE_DISABLE_FILE_MENTIONS=1 claude`
+
+Claude then gets just the paths, with a note to read them using its file tools, so it fetches only what it decides it needs. It needs v2.1.299 or later, and project settings ignore it, so set it in your shell or your user settings.
+
+Source: code.claude.com/docs/en/env-vars, `CLAUDE_CODE_DISABLE_FILE_MENTIONS`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
