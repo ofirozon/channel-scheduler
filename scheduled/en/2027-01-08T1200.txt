@@ -1,0 +1,12 @@
+🖱️ Fullscreen mode turns every click into an action, and sometimes that's not what you meant.
+
+A stray click can move your cursor in the prompt, expand a tool result or open a link. If all you want is the wheel scrolling, start with:
+
+`CLAUDE_CODE_DISABLE_MOUSE_CLICKS=1 claude`
+
+Clicks, drags and hover go quiet and the wheel keeps working. It needs v2.1.195 or later. To get your terminal's own copy-on-select back too, `CLAUDE_CODE_DISABLE_MOUSE=1` turns mouse tracking off entirely, and it wins when both are set.
+
+Source: code.claude.com/docs/en/env-vars, `CLAUDE_CODE_DISABLE_MOUSE_CLICKS`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
