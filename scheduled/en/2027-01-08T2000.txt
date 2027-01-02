@@ -1,0 +1,12 @@
+🌈 The colors in diffs can fight your terminal theme, or just be noise through a screen reader.
+
+Turn them off in any settings file:
+
+`{"syntaxHighlightingDisabled": true}`
+
+Diffs, code blocks and file previews then show as plain text. If only the diffs bother you, `CLAUDE_CODE_SYNTAX_HIGHLIGHT=false` mutes those and leaves the rest alone.
+
+Source: code.claude.com/docs/en/settings-reference, `syntaxHighlightingDisabled`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
