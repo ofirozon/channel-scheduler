@@ -1,0 +1,10 @@
+🔑 Your API key looks right and Claude Code still rejects it. Check your shell before the Console.
+
+`env | grep ANTHROPIC`
+
+direnv, dotenv plugins and IDE terminals can load a stale key from a `.env` file in your project without you ever setting it. If that's what you find, unset it and run `/login` to use your subscription instead. `/status` then shows which credential Claude Code is really using.
+
+Source: code.claude.com/docs/en/errors, "Invalid API key"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
