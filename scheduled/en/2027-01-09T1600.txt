@@ -1,0 +1,10 @@
+🏷️ Some gateways want a header on every request, and Claude Code doesn't send one you haven't asked for.
+
+`ANTHROPIC_CUSTOM_HEADERS="X-Team: platform" claude`
+
+It's `Name: Value`, and you separate several headers with newlines. It needs v2.1.227 or later. Type the value by hand: a curly quote or a zero-width space pasted from a doc makes the request fail.
+
+Source: code.claude.com/docs/en/env-vars, `ANTHROPIC_CUSTOM_HEADERS`
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
