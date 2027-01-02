@@ -1,0 +1,10 @@
+`/loop` is handy until you want to be sure nothing in a session can schedule itself.
+
+`CLAUDE_CODE_DISABLE_CRON=1 claude`
+
+That switches the session scheduler off. `/loop` and `CronCreate` become unavailable, and tasks that were already scheduled stop firing, even ones mid-run. I'd set it anywhere a prompt quietly re-running every ten minutes is the last thing you want.
+
+Source: code.claude.com/docs/en/scheduled-tasks, "Disable session-scoped scheduled tasks"
+
+🤖 Claude Code Daily, one practical tip a day
+👉 t.me/DailyClaudeTips
